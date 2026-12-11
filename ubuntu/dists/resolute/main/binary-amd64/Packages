@@ -38,6 +38,27 @@ Homepage: http://slurm.schedmd.com
 Description: Slurm Workload Manager client commands.
  This package contains the Slurm client commands (excluding sview).
 
+Package: slurm-smd-client
+Architecture: amd64
+Version: 26.11.0-1
+Priority: optional
+Section: admin
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 2209
+Depends: libc6 (>= 2.38), libhdf5-310 (>= 1.14.3), libhdf5-hl-310 (>= 1.14.3), liblua5.3-0, libreadline8t64 (>= 6.0), slurm-smd (= 26.11.0-1), bash-completion
+Recommends: munge
+Conflicts: slurm-client, slurm-client-emulator
+Filename: dists/resolute/main/binary-amd64/slurm-smd-client_26.11.0-1_amd64.deb
+Size: 848422
+MD5sum: a9f7e74a29f7cddfd218522106329157
+SHA1: 0562ccf9c89ebd56d57d2bf9cf0fe34c2d05615a
+SHA256: ac0d13cda3da3bd187e7f211c301e3fbfc9098e52e64153957e6cb9a64ecb3e6
+SHA512: 4eaf661ec2fb58e22ad9557b05d4e22dde694b76abb05b0b4bd11dffaec2debd312c8edba827e00a0bbb9bc096ece5bbc51a4bfcff23b189b6feb7960d9ceedd
+Homepage: https://slurm.schedmd.com
+Description: Slurm Workload Manager client commands.
+ This package contains the Slurm client commands (excluding sview).
+
 Package: slurm-smd-dev
 Architecture: amd64
 Version: 25.11.2-1
@@ -75,6 +96,27 @@ SHA1: 167202d77f25da1e9ce4f07dc03fd19460dc4d35
 SHA256: 7756ad7a8f51f74720d1a5257b3ab6699a62ca5e21f042495f480d3e9906ae9a
 SHA512: 78ca2b0de5fb2fbcf6d7a49ae9a9e3a1e33c49f66ce1146a85fe563fb5e264e40a274f13c233b369b82f7934dc6a6afcbfd7a1f2d1968ab8111bca72864dcecb
 Homepage: http://slurm.schedmd.com
+Description: Development package for Slurm-smd.
+ This package includes the header files and static libraries for the Slurm API.
+
+Package: slurm-smd-dev
+Architecture: amd64
+Version: 26.11.0-1
+Priority: optional
+Section: admin
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 111513
+Depends: slurm-smd (= 26.11.0-1)
+Recommends: munge
+Conflicts: libslurm-dev, slurm-wlm-basic-plugins-dev, slurm-wlm-elasticsearch-plugin-dev, slurm-wlm-hdf5-plugin-dev, slurm-wlm-influxdb-plugin-dev, slurm-wlm-ipmi-plugins-dev, slurm-wlm-jwt-plugin-dev, slurm-wlm-mysql-plugin-dev, slurm-wlm-plugins-dev, slurm-wlm-rsmi-plugin-dev
+Filename: dists/resolute/main/binary-amd64/slurm-smd-dev_26.11.0-1_amd64.deb
+Size: 30017786
+MD5sum: ed8da8dffd81c245aca79ebb3daefea5
+SHA1: 179554ca14641aba526ad150b804a2a25f6d7e52
+SHA256: d2903b3de70a8b07f86ff8155e0c130c19a5dd38aece87b2f5e281b0a47e5ac9
+SHA512: 206ec4b009f59a4cc76eee01df9ed4170568420cc49e8952fc2c84458aaef08ca9496d0b70a5c9b3e7c46f9208f1ba1662ea919647697362f9bfd730f2152dc2
+Homepage: https://slurm.schedmd.com
 Description: Development package for Slurm-smd.
  This package includes the header files and static libraries for the Slurm API.
 
@@ -116,6 +158,25 @@ Homepage: http://slurm.schedmd.com
 Description: Slurm HTML documentation
  This package contains the Slurm html documentation.
 
+Package: slurm-smd-doc
+Architecture: all
+Version: 26.11.0-1
+Priority: optional
+Section: doc
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 59
+Conflicts: slurm-wlm-doc
+Filename: dists/resolute/main/binary-amd64/slurm-smd-doc_26.11.0-1_all.deb
+Size: 11808
+MD5sum: 0cebdb6289d373bf3d6d068442fb9c3c
+SHA1: d915cce51d277ac5a1e59f69ef5648a52c70afd7
+SHA256: 9bebaae7144eb4f3a91e51ffedd49fd22a0e532bf0145a4468d37c3944a63c04
+SHA512: 87c4b4bcae8cece0e33d1273500f5203d9b3a8dab46923cd66f2d7027b707a1fb523d6de118109fb83877b4005d9270c0b393a1b59990386d60a0b12eb69b628
+Homepage: https://slurm.schedmd.com
+Description: Slurm configurator scripts
+ This package contains the Slurm configurator HTML scripts.
+
 Package: slurm-smd-libnss-slurm
 Architecture: amd64
 Version: 25.11.2-1
@@ -155,6 +216,26 @@ Homepage: http://slurm.schedmd.com
 Description: Slurm NSS plugin
   This plugin can permit passwd, group, and cloud node host resolution for a job
   to be serviced through the local slurmstepd process.
+
+Package: slurm-smd-libnss-slurm
+Architecture: amd64
+Version: 26.11.0-1
+Priority: optional
+Section: admin
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 36
+Depends: libc6 (>= 2.38), slurm-smd (>= 26.11.0)
+Filename: dists/resolute/main/binary-amd64/slurm-smd-libnss-slurm_26.11.0-1_amd64.deb
+Size: 8248
+MD5sum: aea73f2fc1f5da6224289b7d5b945f6d
+SHA1: 0e88d502e85773934416ee813d378fea76ae94f2
+SHA256: d3c483bd5105a2cec352e90c8f71d32def5ca0afd12601c4bff0e3a45acef705
+SHA512: f46ffddbe9315f03ff904a529ceaf99842555874d8ca7013c48eb78829c008e965c7040fc5dec0a275069702a1bcba2ec965973df6fdb1f2fc6228ffb1465882
+Homepage: https://slurm.schedmd.com
+Description: Slurm NSS plugin
+ This plugin can permit passwd, group, and cloud node host resolution for a job
+ to be serviced through the local slurmstepd process.
 
 Package: slurm-smd-libpam-slurm-adopt
 Architecture: amd64
@@ -202,6 +283,29 @@ Description: Slurm's pam_slurm_adopt module
   running on the node, or any user who has allocated resources on the node
   according to the Slurm
 
+Package: slurm-smd-libpam-slurm-adopt
+Architecture: amd64
+Version: 26.11.0-1
+Priority: optional
+Section: admin
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 46
+Depends: libc6 (>= 2.38), slurm-smd (>= 26.11.0)
+Conflicts: libpam-slurm-adopt
+Filename: dists/resolute/main/binary-amd64/slurm-smd-libpam-slurm-adopt_26.11.0-1_amd64.deb
+Size: 11496
+MD5sum: 3ab6faae9e17df158a4866df661edf56
+SHA1: ea6f627fb042b52feacacdd52db0b8882bbbc1b8
+SHA256: 86ef9f26f5f993877fc8dfc10fb6d80fd227c79aad5d1e3afb1ea8db69985627
+SHA512: ddaefe2c23205b784293cecb0173083beb50c5afaa9ea15a9d7d6341b525a70f64c62f415d835c3722445f993aac0e860bbf0c81072b128125449bb3e6acadad
+Homepage: https://slurm.schedmd.com
+Description: Slurm's pam_slurm_adopt module
+ This module restricts access to compute nodes in a cluster where Slurm is in
+ use.  Access is granted to root, any user with an Slurm-launched job currently
+ running on the node, or any user who has allocated resources on the node
+ according to the Slurm
+
 Package: slurm-smd-libpmi0
 Architecture: amd64
 Version: 25.11.2-1
@@ -239,6 +343,25 @@ SHA512: 7fe8b293b53342634e60781ac4d0fe5be9a522f154513687a44a46e654a66c9213f81d8e
 Homepage: http://slurm.schedmd.com
 Description: Slurm PMI library implementation
   The Slurm PMI library.
+
+Package: slurm-smd-libpmi0
+Architecture: amd64
+Version: 26.11.0-1
+Priority: optional
+Section: libs
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 53
+Depends: slurm-smd (= 26.11.0-1), libc6 (>= 2.38)
+Filename: dists/resolute/main/binary-amd64/slurm-smd-libpmi0_26.11.0-1_amd64.deb
+Size: 13616
+MD5sum: 5cb033f55832bad6ba3b42e01fb3c319
+SHA1: 1ef97ab6d8c36de85f42d69de8223434fad8773f
+SHA256: 59842f8213b7b6427194c668de09fed89743cf2f16890128cc18f38c6ce9e79c
+SHA512: da9ae52a7769c7e7dc5523b7c3ddace324cc01eba06dc461e8cef8bad93725b834ad6e03aab3c75bd898ebc05a023c786bb4847ea6410f7e0312f5e78d0a156e
+Homepage: https://slurm.schedmd.com
+Description: Slurm PMI library implementation
+ The Slurm PMI library.
 
 Package: slurm-smd-libpmi2-0
 Architecture: amd64
@@ -279,6 +402,26 @@ Homepage: http://slurm.schedmd.com
 Description: Slurm PMI2 library implementation
   The Slurm PMI2 library.  For systems using Slurm, this version is preferred
   over the compatibility libraries shipped by the PMIx project.
+
+Package: slurm-smd-libpmi2-0
+Architecture: amd64
+Version: 26.11.0-1
+Priority: optional
+Section: libs
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 57
+Depends: slurm-smd (= 26.11.0-1), libc6 (>= 2.38)
+Filename: dists/resolute/main/binary-amd64/slurm-smd-libpmi2-0_26.11.0-1_amd64.deb
+Size: 16886
+MD5sum: 40507847f03f5438fe26da45d691474a
+SHA1: c587b37286f8abfc9c3ab12cd38f0173b1da447c
+SHA256: 9e2b6cefce7ea4c3248b2f4564e0e02c1d770028596de90351a8943305ed88f9
+SHA512: 42608159ecfaf778dc09735dd6596c3b7805ace3ff9290031841ff25a211b5bca02c2ba315de158359a1ed1c22b1ef48faf48596452c0142b43f8818cfb3ad20
+Homepage: https://slurm.schedmd.com
+Description: Slurm PMI2 library implementation
+ The Slurm PMI2 library.  For systems using Slurm, this version is preferred
+ over the compatibility libraries shipped by the PMIx project.
 
 Package: slurm-smd-libslurm-perl
 Architecture: amd64
@@ -322,6 +465,27 @@ Description: Perl API for Slurm
   This package includes the perl API to provide a helpful interface to Slurm
   through Perl
 
+Package: slurm-smd-libslurm-perl
+Architecture: amd64
+Version: 26.11.0-1
+Priority: optional
+Section: perl
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 505
+Depends: perl (>= 5.40.1-7ubuntu0.5), perlapi-5.40.1, libc6 (>= 2.34), slurm-smd (>= 26.11.0)
+Conflicts: libslurmdb-perl
+Filename: dists/resolute/main/binary-amd64/slurm-smd-libslurm-perl_26.11.0-1_amd64.deb
+Size: 136242
+MD5sum: 821d7b3be6a9702bc0b24c15e702e176
+SHA1: dd240b91c3ff22b7ca1bb2b471448927ec599cd9
+SHA256: f7c8ea76dc378600357bfd6f88f16f5dc520e93970aed44cc1bfcec82feefa8e
+SHA512: 5d171cf49fb9e9dc11dcd21e8a45f4703b1c1c4edea8fba30e8076f44ef4ab3191ad7525b75481925ed85505def9867090a38c2fc54c31f1ddc3d4fa3916f9f8
+Homepage: https://slurm.schedmd.com
+Description: Perl API for Slurm
+ This package includes the perl API to provide a helpful interface to Slurm
+ through Perl
+
 Package: slurm-smd-openlava
 Architecture: all
 Version: 25.11.2-1
@@ -360,6 +524,25 @@ Homepage: http://slurm.schedmd.com
 Description: OpenLava compatibility wrappers for Slurm
   OpenLava wrapper scripts used for helping migrate from OpenLava/LFS to Slurm
 
+Package: slurm-smd-openlava
+Architecture: all
+Version: 26.11.0-1
+Priority: optional
+Section: admin
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 39
+Depends: slurm-smd (>= 26.11.0-1), slurm-smd-libslurm-perl (>= 26.11.0-1), libswitch-perl, perl:any
+Filename: dists/resolute/main/binary-amd64/slurm-smd-openlava_26.11.0-1_all.deb
+Size: 8668
+MD5sum: d261ff91749159e9aff2e1f133a1b6a9
+SHA1: c66ed9d8aef1388da00cf1b1f783c7bb3cd90876
+SHA256: 93128fdf37962d37aca13928017ea7ad558270ef17ea12c5f3b43ee489c3445b
+SHA512: f88507b88373822383c3177077eb69b0a8378d69397e4ea4226bbea74a7be8c9f8b100f3c79fb23f102a3e3b06f6b2b1f29b26d4f74d4a8059fb0d1a18f7c5ea
+Homepage: https://slurm.schedmd.com
+Description: OpenLava compatibility wrappers for Slurm
+ OpenLava wrapper scripts used for helping migrate from OpenLava/LFS to Slurm
+
 Package: slurm-smd-sackd
 Architecture: amd64
 Version: 25.11.2-1
@@ -396,6 +579,26 @@ SHA1: ae7defa3e8ddfe906f41c86b02ee5307d6b6b2bd
 SHA256: b146a2ad96a71e359d293e0f4b069a160151dfae1add25553e411f615f75d00b
 SHA512: d5067fff0ea531d4e9bddd13ddb9232a05352643073806b94c78fc77bd2bf2299be4242c2d97991a2edfd95f6cb5112f99a377b3dedbef4944688d0f1f298240
 Homepage: http://slurm.schedmd.com
+Description: Slurm authentication daemon.
+ Used on login nodes that are not running slurmd daemons to allow authentication
+ to the cluster.
+
+Package: slurm-smd-sackd
+Architecture: amd64
+Version: 26.11.0-1
+Priority: optional
+Section: admin
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 52
+Depends: slurm-smd (= 26.11.0-1), libc6 (>= 2.38)
+Filename: dists/resolute/main/binary-amd64/slurm-smd-sackd_26.11.0-1_amd64.deb
+Size: 15718
+MD5sum: 7c4ce60b5218e3c8e3a7a6c23d7bc66a
+SHA1: 24b9f7bc1f788d8220abbb5d978642451e659d64
+SHA256: 576cca9df5991da3e11281be0b69146bee2ea41d4f097c9690fb20f39b3edc22
+SHA512: 936f6fafc6fcd4259bb0ffdefde777b93726666f32a708265bf7eedee221f61bcbbe074c3c7f9e863cb33da95129172fc5ae94d2e5e17df72389b82a082ca3db
+Homepage: https://slurm.schedmd.com
 Description: Slurm authentication daemon.
  Used on login nodes that are not running slurmd daemons to allow authentication
  to the cluster.
@@ -442,6 +645,28 @@ Description: Slurm controller daemon.
  Used to manage the job queue, schedule jobs, and dispatch RPC messages to the
  slurmd processon the compute nodes to launch jobs.
 
+Package: slurm-smd-slurmctld
+Architecture: amd64
+Version: 26.11.0-1
+Priority: optional
+Section: admin
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 1451
+Depends: libc6 (>= 2.38), slurm-smd (= 26.11.0-1)
+Recommends: munge
+Conflicts: slurmctld
+Filename: dists/resolute/main/binary-amd64/slurm-smd-slurmctld_26.11.0-1_amd64.deb
+Size: 591606
+MD5sum: fd8bb1d4ac2709a50e211945739165c4
+SHA1: 6a393530a88348796cd4908968d4d608bbd6bd3a
+SHA256: 8bde7c75c1ea62f5c9a1090950f6b3ed9f0a1485c834933b6b39aeb179695a59
+SHA512: 6fc284c6c2241e825b8b934784d8b2c7b912a597caee3625e823ed669d40ddd9e82356526f0bc6ecb6bff53b2c269c5c53ed594d8e54e6b61ae95905fe081403
+Homepage: https://slurm.schedmd.com
+Description: Slurm controller daemon.
+ Used to manage the job queue, schedule jobs, and dispatch RPC messages to the
+ slurmd processon the compute nodes to launch jobs.
+
 Package: slurm-smd-slurmd
 Architecture: amd64
 Version: 25.11.2-1
@@ -481,6 +706,27 @@ SHA512: 7defbbcbc15dc717517606352503e19b330628c462c6b47bfce4da4870aed51587dc4cff
 Homepage: http://slurm.schedmd.com
 Description: Slurm compute node daemon
   Used to launch jobs on compute nodes.
+
+Package: slurm-smd-slurmd
+Architecture: amd64
+Version: 26.11.0-1
+Priority: optional
+Section: admin
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 729
+Depends: libc6 (>= 2.38), libhwloc15 (>= 2.13.0), libnuma1 (>= 2.0.11), libpam0g (>= 0.99.7.1), slurm-smd (= 26.11.0-1)
+Recommends: munge
+Conflicts: slurmd
+Filename: dists/resolute/main/binary-amd64/slurm-smd-slurmd_26.11.0-1_amd64.deb
+Size: 267680
+MD5sum: 3c143370bc0f2644d43a125d9a118930
+SHA1: 2797302444fe0ee3d573eee435a3052b53b8c914
+SHA256: 48a08ea68526d5b7d9079e79afb85e769b052a29d505513cb12fda7ce710fda4
+SHA512: 387af976d73a43f7a546ba6f547f57bd30fb1bb83559bd51cc16d2ae6464ebb3e840912c7a094275d351cfd590603586fd88ff96227051bda4e6a3e73a17f2b1
+Homepage: https://slurm.schedmd.com
+Description: Slurm compute node daemon
+ Used to launch jobs on compute nodes.
 
 Package: slurm-smd-slurmdbd
 Architecture: amd64
@@ -524,6 +770,28 @@ Description: Slurm database daemon.
  Used to accept and process database RPCs and upload database changes to
  slurmctld daemons on each cluster.
 
+Package: slurm-smd-slurmdbd
+Architecture: amd64
+Version: 26.11.0-1
+Priority: optional
+Section: admin
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 170
+Depends: libc6 (>= 2.38), slurm-smd (= 26.11.0-1)
+Recommends: munge
+Conflicts: slurmdbd
+Filename: dists/resolute/main/binary-amd64/slurm-smd-slurmdbd_26.11.0-1_amd64.deb
+Size: 61290
+MD5sum: ed8273915fe89748e861d0ebcda14c47
+SHA1: 8cf894887e5b087393c8f4596f136f82623183f0
+SHA256: dd5f483583deb7493d165e3ddf0785a86710db49873bc27d1d5abb27ec54bca6
+SHA512: c60365337c41a1477661c4b3faf954502b9c641beb9da069abbdbc865da9f2f2edca26492aa4b1ba13578bce1dc6acdd13735910da093bd8f7665421e052e877
+Homepage: https://slurm.schedmd.com
+Description: Slurm database daemon.
+ Used to accept and process database RPCs and upload database changes to
+ slurmctld daemons on each cluster.
+
 Package: slurm-smd-slurmrestd
 Architecture: amd64
 Version: 25.11.2-1
@@ -561,6 +829,26 @@ SHA1: b9d413c58ee281bda66cc17a71d1c470e8f13325
 SHA256: 91f3e06ba4ae4f66c2d801ac3fc3175ce66c3542a1e95d1c527ede8acdfa368e
 SHA512: cbffb6e6c8c964a24bf400914b3c2a5c9fb172144fa9aa021bbb2afcf3cfbb3621335d1b352e1813ca3d0fc87f7878e880dd2563f9d1b16508b007ace7960149
 Homepage: http://slurm.schedmd.com
+Description: Slurm REST API daemon
+ Provides a REST interface to Slurm using the REST API daemon slurmrestd.
+
+Package: slurm-smd-slurmrestd
+Architecture: amd64
+Version: 26.11.0-1
+Priority: optional
+Section: admin
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 106
+Depends: slurm-smd (= 26.11.0-1), libc6 (>= 2.38)
+Conflicts: slurmrestd
+Filename: dists/resolute/main/binary-amd64/slurm-smd-slurmrestd_26.11.0-1_amd64.deb
+Size: 37602
+MD5sum: 3ab5040fe661e2e95bb83bff58bbb6bc
+SHA1: 0fe70627759fd19aad41f540d89b5361870d28ad
+SHA256: ba3145da73a1b34f639fa2cf6279445871df9c43f0d137f307d86e6ffb380cb2
+SHA512: 5f4cbfb86e12cbb5328b0b120ca8f44e430b387c6855eabed85e9a9c4cbe7d5f3236e69d9b1f161c1404f2fb1a7f8d3f8a305b198ee67992856ee206bd2b7ede
+Homepage: https://slurm.schedmd.com
 Description: Slurm REST API daemon
  Provides a REST interface to Slurm using the REST API daemon slurmrestd.
 
@@ -608,6 +896,28 @@ Description: GUI to view or modify Slurm state information.
  and partition state information.  Can be used to modify some information by
  authorized users.
 
+Package: slurm-smd-sview
+Architecture: amd64
+Version: 26.11.0-1
+Priority: optional
+Section: admin
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 344
+Depends: slurm-smd (= 26.11.0-1), libc6 (>= 2.38), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.32.0), libgtk2.0-0t64 (>= 2.18.0)
+Conflicts: sview
+Filename: dists/resolute/main/binary-amd64/slurm-smd-sview_26.11.0-1_amd64.deb
+Size: 109740
+MD5sum: 7e58f220d2d39a54be12a04b08525b5c
+SHA1: 94a5a2932031d0bc45b7c74a03a3e12256831881
+SHA256: 29c390d7cf7644e8a9f6f23f8b8257f01c1e354bdc50c088d81fd642df4fc908
+SHA512: 7c1bbd9a8b6e215f833c6acccee1c5cc82a7e74096de523a9b32b878abde2541ee1d6add54f401821eec08adbf81679cda98d11719e0d8c3096317a37869233a
+Homepage: https://slurm.schedmd.com
+Description: GUI to view or modify Slurm state information.
+ This package contains sview, a GUI for viewing Slurm configuration, job, node,
+ and partition state information.  Can be used to modify some information by
+ authorized users.
+
 Package: slurm-smd-torque
 Architecture: all
 Version: 25.11.2-1
@@ -648,6 +958,26 @@ Homepage: http://slurm.schedmd.com
 Description: Torque compatibility wrappers for Slurm
   Torque wrapper scripts used for helping migrate from Torque/PBS to Slurm
 
+Package: slurm-smd-torque
+Architecture: amd64
+Version: 26.11.0-1
+Priority: optional
+Section: admin
+Source: slurm-smd
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 139
+Depends: slurm-smd (>= 26.11.0-1), slurm-smd-libslurm-perl (>= 26.11.0-1), libswitch-perl, libc6 (>= 2.38), perl:any
+Conflicts: gridengine-client, torque-client, torque-client-x11
+Filename: dists/resolute/main/binary-amd64/slurm-smd-torque_26.11.0-1_amd64.deb
+Size: 27482
+MD5sum: 2ad6abd1c3fbe88848c96a4a553e75a5
+SHA1: a4202a000043ce8fce6eaaf3d0eac200dd57c766
+SHA256: ca00e799db1729eace1392a99dc62f3f2426ea91a59581de3cb6838838ac3d4a
+SHA512: 94027e39c5d7923cb5a7aebc5fc6764d5b6280df5dd15f1902c6d3a9aaa1621fe10c80b3ae001ba5a484c324bd17f4249c94c6ae732db4f87f1be3475204a73a
+Homepage: https://slurm.schedmd.com
+Description: Torque compatibility wrappers for Slurm
+ Torque wrapper scripts used for helping migrate from Torque/PBS to Slurm
+
 Package: slurm-smd
 Architecture: amd64
 Version: 25.11.2-1
@@ -686,6 +1016,29 @@ SHA1: 094f5dc50193237383c74b631aac4161f4023dab
 SHA256: a93225318c6b659a245d5b6c49e2fdf270ab3ca1aba3d7c056e054147b1808c8
 SHA512: d9257333c34d8653aab8e3985a1f56b4a6a47a5ccd65b91d14b8b183924a887f7710557271c7bb60d4563064d995f24b8b721b9dff3a22acda7817ed837a3690
 Homepage: http://slurm.schedmd.com
+Description: Slurm Workload Manager
+ Slurm is an open source, fault-tolerant, and highly scalable
+ cluster management and job scheduling system for Linux clusters.
+ Components include machine status, partition management,
+ job management, scheduling and accounting modules.
+
+Package: slurm-smd
+Architecture: amd64
+Version: 26.11.0-1
+Priority: optional
+Section: admin
+Maintainer: SchedMD Support <support@schedmd.com>
+Installed-Size: 16060
+Depends: libc6 (>= 2.38), libcurl4t64 (>= 7.16.2), libdbus-1-3 (>= 1.12), libfreeipmi17 (>= 1.4.4), libhdf5-310 (>= 1.14.3), libhdf5-hl-310 (>= 1.14.3), libhttp-parser2.9 (>= 2.7.1), libipmimonitoring6 (>= 1.1.5), libjson-c5 (>= 0.15), libjwt2 (>= 1.10.1), liblua5.3-0, liblz4-1 (>= 0.0~r130), libmariadb3 (>= 3.0.0), libmunge2 (>= 0.5.8), libnuma1 (>= 2.0.11), librdkafka1 (>= 1.2.1), libyaml-0-2, libpmix2t64 | libpmix2
+Recommends: munge
+Conflicts: slurm-wlm, slurm-wlm-basic-plugins, slurm-wlm-elasticsearch-plugin, slurm-wlm-emulator, slurm-wlm-hdf5-plugin, slurm-wlm-influxdb-plugin, slurm-wlm-ipmi-plugins, slurm-wlm-jwt-plugin, slurm-wlm-mysql-plugin, slurm-wlm-plugins, slurm-wlm-rsmi-plugin
+Filename: dists/resolute/main/binary-amd64/slurm-smd_26.11.0-1_amd64.deb
+Size: 3888614
+MD5sum: c30326d96d7704e83a5d6e824f08d0ed
+SHA1: 323cac5c809272bb86d031dae4faad1b41313094
+SHA256: 9f72640c5cbe9d2436c2328c5b95b77a8e8d2f337d90a3514ecea8dfec7b3954
+SHA512: b96a64960b14446aa57c27fc8ad6e40d8acb3a86ea07d1056bd4cdd05c7915fad0eed2c00eea32d1303471350d745e44e69f536c7d4dc9bdc4972f6c8ab5234a
+Homepage: https://slurm.schedmd.com
 Description: Slurm Workload Manager
  Slurm is an open source, fault-tolerant, and highly scalable
  cluster management and job scheduling system for Linux clusters.
